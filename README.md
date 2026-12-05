@@ -174,7 +174,7 @@ Le binaire a été strippé : les noms des fonctions et des variables ne sont pl
 
 Le mot de passe est plus difficile à trouver cette fois ! Si vous êtes un peu perdus n'hésitez pas à comparer ce que ghidra a décompilé du tp1 avec ce qu'il a décompilé du tp2.
 
-Conseil : N'hésitez pas à programmer un petit script pour décoder le flag si nécessaire.
+Conseil : N'hésitez pas à programmer un petit script pour décoder le flag si nécessaire. Le squelette script_tp2.py est à disposition si vous ne voulez pas partir de rien.
 
 ## TP 3
 
