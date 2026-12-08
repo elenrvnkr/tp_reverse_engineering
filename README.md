@@ -170,7 +170,7 @@ Le programme poursuit son exécution et affiche le résultat.
 
 ## TP 2
 
-Le binaire a été strippé : les noms des fonctions et des variables ne sont plus disponibles. Cela fait qu'en ouvrant Ghidra, les fonctions et les variables n'ont plus les noms écrits par le développeur : les noms sont générés automatiquement par Ghidra. Vous êtes aussi placé au début de la fonction d'`entry` et pas au début du main. Dans les ELF compilés avec gcc, dans la fonction `entry`, le premier argument passé à __libc_start_main est l’adresse du main.
+Le développeur n'est pas très content que vous ayez trouvé le mot de passe 😡. Il a donc décidé de renforcer son code pour éviter que vous retrouvez de nouveau. Il a également décider de stripper le binaire, c'est-à-dire que les noms des fonctions et des variables ne sont plus disponibles. Cela fait qu'en ouvrant Ghidra, les fonctions et les variables n'ont plus les noms écrits par le développeur : les noms sont générés automatiquement par Ghidra. Vous êtes aussi placé au début de la fonction d'`entry` et pas au début du main. Dans les ELF compilés avec gcc, dans la fonction `entry`, le premier argument passé à __libc_start_main est l’adresse du main.
 
 Le mot de passe est plus difficile à trouver cette fois ! Si vous êtes un peu perdus n'hésitez pas à comparer ce que ghidra a décompilé du tp1 avec ce qu'il a décompilé du tp2.
 
