@@ -44,22 +44,10 @@ SVP, n'utilisez pas l'IA qui pourrait tout faire à votre place... C'est pas not
 
 Un seul désassembleur et un seul débogueur sont nécessaires.
 
-Si vous avez déjà Ghidra, il n'est pas nécessaire d'installer IDA (même si les deux peuvent être utilisés).
+Veuillez suivre le `install.md` pour faire l'installation.
 
-### Désassembleur : Ghidra
-
-Documentation et téléchargement :  
+Documentation Ghidra :  
 https://github.com/NationalSecurityAgency/ghidra
-
-### Débogueur : GDB
-
-Installation :
-
-```bash
-sudo apt-get install gdb
-```
-
-Il existe également des interfaces graphiques permettant de faciliter l'utilisation de GDB.
 
 Aide-mémoire des commandes GDB :  
 https://visualgdb.com/gdbreference/commands/
