@@ -12,7 +12,7 @@ Il existe également des interfaces graphiques permettant de faciliter l'utilisa
  Documentation : https://github.com/NationalSecurityAgency/ghidra
 
 ### 1. Installer la bonne JDK : 
-Assurez-vous d'avoir une JDK en version 25+, si ce n'est pas le cas, téléchargez le tar.gz ici : [JDK 25 64-bit](https://adoptium.net/temurin/releases) pour l'installer
+Assurez-vous d'avoir une JDK en version 25+ (à l'aide de la commande `java -version`), si ce n'est pas le cas, téléchargez le tar.gz ici : [JDK 25 64-bit](https://adoptium.net/temurin/releases) pour l'installer
 
 ### 2. Télécharger Ghidra 
 
