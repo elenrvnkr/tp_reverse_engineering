@@ -58,7 +58,7 @@ https://visualgdb.com/gdbreference/commands/
 
 Le binaire n'a pas été strippé : il a gardé les noms des variables et des fonctions.
 
-Ce premier TP devrait être assez facile ! Ouvrez le fichier avec Ghidra ou IDA afin de prendre en main l'outil et de comprendre les informations affichées.
+Ce premier TP devrait être assez facile ! Ouvrez le fichier avec Ghidra ou IDA afin de prendre en main l'outil et de comprendre les informations affichées. Prenez votre temps pour bien comprendre les TPs suivants.
 
 Le mot de passe peut être trouvé en une commande en statique et en dynamique. Quels sont ces deux commandes ?
 
