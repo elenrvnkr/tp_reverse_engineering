@@ -6,6 +6,7 @@ Installation :
 ```bash
 sudo apt-get install gdb
 ```
+Il existe également des interfaces graphiques permettant de faciliter l'utilisation de GDB si vous voulez en installer.
 
 ## Installation du désassembleur : Ghidra 
  Documentation : https://github.com/NationalSecurityAgency/ghidra
