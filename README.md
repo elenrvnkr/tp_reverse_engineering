@@ -216,6 +216,8 @@ N'hésitez pas à consulter la documentation Microsoft pour approfondir vos rech
 
 https://learn.microsoft.com/fr-fr/
 
+Si vous n'êtes pas sur Windows ou ne possédez pas de VMs Windows, l'exécution réussie du programme est documentée dans l'image `aide_tp_bonus.png`.
+
 ## Pour aller plus loin
 
 Si vous avez terminé tous les TP et souhaitez continuer la rétro-ingénierie :
